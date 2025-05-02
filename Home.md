@@ -1,3 +1,6 @@
 # GoZen wiki
+This wiki has two parts, one for people who want to use GoZen for video editing and the other part is for developers wanting to contribute/use the code of the GoZen project.
 
-In here I'll be documenting how the editor works and how to do development on it.
+## For users
+
+## For developers
